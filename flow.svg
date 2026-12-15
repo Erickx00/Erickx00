@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Request flow: Client, Controller, Service, Repository, Database">
+  <style>
+    text { font-family: 'Fira Code', Consolas, Menlo, monospace; font-size: 24px; fill: #C9D1D9; text-anchor: middle; }
+    .box { fill: #0D1117; stroke: #39D353; stroke-width: 3; animation: pulse 4s infinite; }
+    .wire { stroke: #39D353; stroke-width: 3; stroke-dasharray: 8 8; animation: dash 1s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -16; } }
+    @keyframes pulse { 0%, 20%, 100% { stroke-opacity: .35; } 10% { stroke-opacity: 1; } }
+  </style>
+  <rect width="1200" height="180" rx="18" fill="#010409"/>
+  <path class="wire" d="M110 90H1090" fill="none"/>
+  <circle r="10" cy="90" fill="#7CFFCB">
+    <animate attributeName="cx" values="110;1090;110" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <rect class="box" x="25" y="55" width="180" height="70" rx="12"/>
+  <rect class="box" x="265" y="55" width="180" height="70" rx="12" style="animation-delay:.5s"/>
+  <rect class="box" x="510" y="55" width="180" height="70" rx="12" style="animation-delay:1s"/>
+  <rect class="box" x="750" y="55" width="190" height="70" rx="12" style="animation-delay:1.5s"/>
+  <rect class="box" x="995" y="55" width="180" height="70" rx="12" style="animation-delay:2s"/>
+  <text x="115" y="98">Client</text>
+  <text x="355" y="98">Controller</text>
+  <text x="600" y="98">Service</text>
+  <text x="845" y="98">Repository</text>
+  <text x="1085" y="98">Database</text>
+</svg>
