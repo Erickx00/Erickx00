@@ -1,49 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Erick Lucas - Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+  <title id="title">Erick Lucas · Backend Developer · Java + Spring Boot</title>
   <defs>
-    <linearGradient id="neon" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
-      <stop offset="0" stop-color="#39D353"/>
-      <stop offset="0.5" stop-color="#7CFFCB"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="6s" repeatCount="indefinite"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#121832"/><stop offset=".55" stop-color="#433565"/><stop offset="1" stop-color="#ff986f"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#39D353" stroke-opacity="0.10"/>
-    </pattern>
-    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="card"><rect width="1200" height="420" rx="24"/></clipPath>
-    <clipPath id="type1">
-      <rect x="230" y="270" height="45" width="740">
-        <animate attributeName="width" values="0;740;740;0" keyTimes="0;0.3;0.95;1" dur="9s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
+    <linearGradient id="shade">
+      <stop stop-color="#080f21"/><stop offset=".38" stop-color="#080f21" stop-opacity=".95"/><stop offset=".8" stop-color="#080f21" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff3b3"/><stop offset="1" stop-color="#ff8067"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-12 28h6l-14 26h9l-17 30h24v14h8V84h24L11 54h9L6 28h6Z"/>
+    <path id="star" d="M0 -6L1 -1L6 0L1 1L0 6L-1 1L-6 0L-1 -1Z"/>
+    <clipPath id="frame"><rect width="1200" height="320" rx="22"/></clipPath>
   </defs>
   <style>
-    .mono { font-family: 'Fira Code', Consolas, Menlo, monospace; }
-    .dot { animation: float 6s ease-in-out infinite; }
-    .ok { animation: ok 9s infinite; }
-    @keyframes float { 50% { transform: translateY(-22px); opacity: .25; } }
-    @keyframes ok { 0%, 32% { opacity: 0; } 36%, 95% { opacity: 1; } 100% { opacity: 0; } }
+    .steam { animation: rise 3.6s ease-in-out infinite }
+    .stars { animation: blink 4s ease-in-out infinite }
+    @keyframes rise { 0% {opacity:0;transform:translateY(10px)} 40% {opacity:.85} 100% {opacity:0;transform:translateY(-18px)} }
+    @keyframes blink { 50% {opacity:.35} }
+    @media (prefers-reduced-motion:reduce) { .steam,.stars {animation:none} }
   </style>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="420" fill="#0D1117"/>
-    <rect width="1200" height="420" fill="url(#grid)"/>
-    <g fill="#39D353">
-      <circle class="dot" cx="90" cy="100" r="4"/>
-      <circle class="dot" cx="210" cy="220" r="3" style="animation-delay:-2s"/>
-      <circle class="dot" cx="1090" cy="120" r="5" style="animation-delay:-1s"/>
-      <circle class="dot" cx="980" cy="230" r="3" style="animation-delay:-4s"/>
-      <circle class="dot" cx="1140" cy="330" r="4" style="animation-delay:-3s"/>
-      <circle class="dot" cx="60" cy="300" r="3" style="animation-delay:-5s"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <g fill="#fff4cd" class="stars">
+      <use xlink:href="#star" x="655" y="94"/><use xlink:href="#star" x="803" y="38"/>
+      <use xlink:href="#star" x="1094" y="85"/><use xlink:href="#star" x="938" y="59"/>
+      <path d="M720 54h3v3h-3zM767 107h3v3h-3zM1045 33h3v3h-3zM894 24h3v3h-3zM1155 50h3v3h-3zM566 39h3v3h-3z"/>
     </g>
-    <text x="600" y="150" text-anchor="middle" class="mono" font-size="100" font-weight="bold" fill="url(#neon)" filter="url(#glow)">Erick Lucas</text>
-    <text x="600" y="210" text-anchor="middle" class="mono" font-size="34" fill="#C9D1D9">&lt;BackendDeveloper /&gt;</text>
-    <rect x="200" y="255" width="800" height="125" rx="14" fill="#010409" stroke="#39D353" stroke-opacity="0.45"/>
-    <g clip-path="url(#type1)">
-      <text x="230" y="302" class="mono" font-size="28" fill="#C9D1D9"><tspan fill="#39D353">$</tspan> ./mvnw spring-boot:run</text>
+    <circle cx="834" cy="166" r="83" fill="#ffae86" opacity=".09"/>
+    <circle cx="834" cy="166" r="66" fill="url(#sun)"/>
+    <path fill="#ee987e" d="M737 154h110l-110 4zM811 174h154v4H811zM694 186h192v6H694z"/>
+    <path fill="#604771" d="M430 244l215-92 49 29 46-17 89 51 106-71 45 13 105-52 115 41v174H430Z"/>
+    <path fill="#32305a" d="M400 235l203-83 69 15 130 62 115-42 60 4 132-57 91 44v142H400Z"/>
+    <path fill="#131d38" d="M400 180l160-42 240 132 400-84v134H400Z"/>
+    <g fill="#0a1328">
+      <use xlink:href="#pine" transform="translate(680 162) scale(1.1)"/><use xlink:href="#pine" x="721" y="193"/>
+      <use xlink:href="#pine" transform="translate(762 221) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(1110 137) scale(1.4)"/>
+      <use xlink:href="#pine" transform="translate(1175 65) scale(2.1)"/>
+      <path d="M0 265H1200V320H0Z"/>
     </g>
-    <text x="230" y="352" class="mono ok" font-size="28" fill="#39D353">✔ Started ErickLucas — always learning</text>
+    <rect width="1200" height="320" fill="url(#shade)"/>
+    <!-- Coffee and rising steam -->
+    <g fill="none" stroke="#fff3d2" stroke-width="7" stroke-linecap="round">
+      <path class="steam" d="M942 160q-12-12 0-24t0-24"/>
+      <path class="steam" style="animation-delay:-2.4s" d="M968 155q-12-15 0-30t0-30"/>
+      <path class="steam" style="animation-delay:-1.2s" d="M994 160q-12-12 0-24t0-24"/>
+    </g>
+    <path d="M1017 197h22a23 23 0 0 1 0 46h-25" fill="none" stroke="#6bd4bf" stroke-width="13"/>
+    <path fill="#a3ffe3" d="M905 178h122v51q0 40-40 40h-42q-40 0-40-40Z"/>
+    <path fill="#54bfaf" d="M1005 178h22v51q0 40-40 40h-42q-21 0-31-13h53q38 0 38-38Z"/>
+    <path d="M947 208l-13 11 13 11m34-22 13 11-13 11m-12-29-10 36" fill="none" stroke="#103449" stroke-width="6"/>
+    <path d="M882 271h176l-16 10H898Z" fill="#75ddc7"/>
+    <g font-family="Consolas, monospace" fill="#96ffdc">
+      <text x="70" y="82" font-size="26" letter-spacing="3">@Erickx00</text>
+      <text x="70" y="250" font-size="31">Java <tspan fill="#ffb58c">+</tspan> Spring Boot</text>
+    </g>
+    <g font-family="Segoe UI, Arial, sans-serif" fill="#f5f7ff">
+      <text x="64" y="171" font-size="95" font-weight="700" letter-spacing="-4">Erick Lucas</text>
+      <text x="69" y="213" font-size="32" fill="#c2cce5">Backend Developer</text>
+    </g>
   </g>
 </svg>

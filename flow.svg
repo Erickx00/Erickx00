@@ -1,24 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Request flow: Client, Controller, Service, Repository, Database">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 136" role="img" aria-labelledby="title">
+  <title id="title">POST /clientes → ViaCEP → H2 → 201 Created</title>
   <style>
-    text { font-family: 'Fira Code', Consolas, Menlo, monospace; font-size: 24px; fill: #C9D1D9; text-anchor: middle; }
-    .box { fill: #0D1117; stroke: #39D353; stroke-width: 3; animation: pulse 4s infinite; }
-    .wire { stroke: #39D353; stroke-width: 3; stroke-dasharray: 8 8; animation: dash 1s linear infinite; }
-    @keyframes dash { to { stroke-dashoffset: -16; } }
-    @keyframes pulse { 0%, 20%, 100% { stroke-opacity: .35; } 10% { stroke-opacity: 1; } }
+    text { font-family: Consolas, monospace; font-size:30px; font-weight:bold; text-anchor: middle; fill: #f5f7ff }
+    .packet { animation: request 5s ease-in-out infinite }
+    @keyframes request {
+      0% {opacity:0}
+      8% {opacity:1; transform:translateX(0)}
+      30%,40% {transform:translateX(303px)}
+      62%,72% {transform:translateX(505px)}
+      94% {opacity:1;transform:translateX(755px)}
+      100% {opacity:0;transform:translateX(755px)}
+    }
+    @media (prefers-reduced-motion:reduce) { .packet {animation:none} }
   </style>
-  <rect width="1200" height="180" rx="18" fill="#010409"/>
-  <path class="wire" d="M110 90H1090" fill="none"/>
-  <circle r="10" cy="90" fill="#7CFFCB">
-    <animate attributeName="cx" values="110;1090;110" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <rect class="box" x="25" y="55" width="180" height="70" rx="12"/>
-  <rect class="box" x="265" y="55" width="180" height="70" rx="12" style="animation-delay:.5s"/>
-  <rect class="box" x="510" y="55" width="180" height="70" rx="12" style="animation-delay:1s"/>
-  <rect class="box" x="750" y="55" width="190" height="70" rx="12" style="animation-delay:1.5s"/>
-  <rect class="box" x="995" y="55" width="180" height="70" rx="12" style="animation-delay:2s"/>
-  <text x="115" y="98">Client</text>
-  <text x="355" y="98">Controller</text>
-  <text x="600" y="98">Service</text>
-  <text x="845" y="98">Repository</text>
-  <text x="1085" y="98">Database</text>
+  <rect width="1100" height="136" rx="18" fill="#0c1429"/>
+  <text x="158" y="63">POST /clientes</text>
+  <text x="461" y="63">ViaCEP</text>
+  <text x="663" y="63">H2</text>
+  <text x="913" y="63" style="fill:#96ffdc">201 Created</text>
+  <path d="M158 97H913" stroke="#566888" stroke-width="3"/>
+  <path d="M312 90l9 7-9 7m247-14 9 7-9 7m225-14 9 7-9 7" fill="none" stroke="#96ffdc" stroke-width="4"/>
+  <g fill="#96ffdc">
+    <circle cx="158" cy="97" r="6"/><circle cx="461" cy="97" r="6"/>
+    <circle cx="663" cy="97" r="6"/><circle cx="913" cy="97" r="6"/>
+  </g>
+  <circle class="packet" cx="158" cy="97" r="10" fill="#ffb58c"/>
 </svg>
