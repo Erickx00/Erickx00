@@ -38,6 +38,14 @@ A malformed postal code returns `400 Bad Request`. A correctly formatted code th
 - **Front-end** · HTML, CSS, JavaScript, TypeScript
 - **Tools** · Git, GitHub, Docker, Postman, IntelliJ IDEA, VS Code
 
+## Languages in my projects
+
+<p align="center">
+  <a href="./languages.svg"><img src="./languages.svg" width="680" alt="Language breakdown. Java leads, followed by TypeScript."></a>
+</p>
+
+Share of code bytes by language across my public repositories, excluding forks.
+
 <details>
 <summary><strong>My GitHub activity</strong></summary>
 
