@@ -77,3 +77,13 @@ Share of code bytes by language across my public repositories, excluding forks.
 <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Languages by commit count">
 
 </details>
+
+<details>
+<summary><strong>🐍 Release the snake on my contribution graph</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Erickx00/Erickx00/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Erickx00/Erickx00/output/snake.svg" width="100%" alt="Snake moving through my contributions">
+</picture>
+
+</details>
