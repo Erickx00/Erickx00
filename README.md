@@ -29,7 +29,30 @@ Content-Type: application/json
 {"nome": "Maria Silva", "endereco": {"cep": "01001-000"}}
 ```
 
-A malformed postal code returns `400 Bad Request`. A correctly formatted code that ViaCEP can’t find returns `404 Not Found`.
+### 🐈 What does the API return?
+
+The cat walked across the keyboard and submitted `123` as the postal code. Pick a status code to check your answer.
+
+<details>
+<summary><code>201 Created</code></summary>
+
+The API only creates a customer after validating the address. Try the postal code from the example above.
+
+</details>
+
+<details>
+<summary><code>400 Bad Request</code></summary>
+
+**Correct!** The code is five digits short. The API rejects the format before contacting ViaCEP.
+
+</details>
+
+<details>
+<summary><code>404 Not Found</code></summary>
+
+That would mean ViaCEP couldn't find a correctly formatted code. Here the format itself is invalid.
+
+</details>
 
 ## Tech stack
 
