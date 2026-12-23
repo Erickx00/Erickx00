@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img">
+<title>Java 79.4%, TypeScript 12.4%, CSS 3.3%, Python 2.3%, JavaScript 2.0%, Other / Outras 0.6%</title>
+<rect width="680" height="290" rx="20" fill="#0c1429"/>
+<g transform="translate(145 145) rotate(-90)" fill="none" stroke-width="32">
+<circle r="94" stroke="#85efd1" stroke-dasharray="468.928253 590.619419" stroke-dashoffset="0.000000"/>
+<circle r="94" stroke="#ffac80" stroke-dasharray="73.325152 590.619419" stroke-dashoffset="-468.928253"/>
+<circle r="94" stroke="#b9a4ff" stroke-dasharray="19.337301 590.619419" stroke-dashoffset="-542.253405"/>
+<circle r="94" stroke="#74baff" stroke-dasharray="13.623771 590.619419" stroke-dashoffset="-561.590707"/>
+<circle r="94" stroke="#ffe081" stroke-dasharray="11.660517 590.619419" stroke-dashoffset="-575.214478"/>
+<circle r="94" stroke="#f18bb1" stroke-dasharray="3.744424 590.619419" stroke-dashoffset="-586.874995"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" fill="#f5f7ff">
+<text x="145" y="143" text-anchor="middle" font-size="32">100%</text>
+<text x="145" y="169" text-anchor="middle" font-size="17" fill="#bfcae2">BYTES</text>
+<circle cx="310" cy="47.5" r="7" fill="#85efd1"/><text x="330" y="54.5">Java</text><text x="638" y="54.5" text-anchor="end" fill="#85efd1">79.4%</text>
+<circle cx="310" cy="86.5" r="7" fill="#ffac80"/><text x="330" y="93.5">TypeScript</text><text x="638" y="93.5" text-anchor="end" fill="#ffac80">12.4%</text>
+<circle cx="310" cy="125.5" r="7" fill="#b9a4ff"/><text x="330" y="132.5">CSS</text><text x="638" y="132.5" text-anchor="end" fill="#b9a4ff">3.3%</text>
+<circle cx="310" cy="164.5" r="7" fill="#74baff"/><text x="330" y="171.5">Python</text><text x="638" y="171.5" text-anchor="end" fill="#74baff">2.3%</text>
+<circle cx="310" cy="203.5" r="7" fill="#ffe081"/><text x="330" y="210.5">JavaScript</text><text x="638" y="210.5" text-anchor="end" fill="#ffe081">2.0%</text>
+<circle cx="310" cy="242.5" r="7" fill="#f18bb1"/><text x="330" y="249.5">Other / Outras</text><text x="638" y="249.5" text-anchor="end" fill="#f18bb1">0.6%</text>
+</g>
+</svg>
