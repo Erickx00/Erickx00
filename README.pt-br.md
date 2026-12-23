@@ -29,7 +29,30 @@ Content-Type: application/json
 {"nome": "Maria Silva", "endereco": {"cep": "01001-000"}}
 ```
 
-Se o CEP estiver fora do formato esperado, a API retorna `400 Bad Request`. Se o formato for válido, mas o CEP não existir, retorna `404 Not Found`.
+### 🐈 Qual resposta a API devolve?
+
+O gato pisou no teclado e enviou o CEP `123`. Qual código HTTP você espera? Abra uma opção para conferir.
+
+<details>
+<summary><code>201 Created</code></summary>
+
+O cadastro só é criado depois que o endereço é validado. Tente de novo com o CEP do exemplo acima.
+
+</details>
+
+<details>
+<summary><code>400 Bad Request</code></summary>
+
+**Acertou!** Faltam cinco dígitos. A API rejeita o formato antes de consultar o ViaCEP.
+
+</details>
+
+<details>
+<summary><code>404 Not Found</code></summary>
+
+Esse seria o caso de um CEP com formato válido que o ViaCEP não encontrou. Aqui, o problema é o formato.
+
+</details>
 
 ## Tecnologias
 
