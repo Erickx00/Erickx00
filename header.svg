@@ -19,7 +19,13 @@
     .stars { animation: blink 4s ease-in-out infinite }
     @keyframes rise { 0% {opacity:0;transform:translateY(10px)} 40% {opacity:.85} 100% {opacity:0;transform:translateY(-18px)} }
     @keyframes blink { 50% {opacity:.35} }
-    @media (prefers-reduced-motion:reduce) { .steam,.stars {animation:none} }
+    .eyes { transform-origin: 0 -61px; animation: blinkCat 5s infinite }
+    .tail { animation: sway 3s ease-in-out infinite }
+    .birds { animation: glide 7s ease-in-out infinite alternate }
+    @keyframes blinkCat { 0%,90%,95%,100% {transform:scaleY(1)} 93% {transform:scaleY(.08)} }
+    @keyframes sway { 50% {transform:rotate(10deg)} }
+    @keyframes glide { to {transform:translate(36px,-12px)} }
+    @media (prefers-reduced-motion:reduce) { .steam,.stars,.eyes,.tail,.birds {animation:none} }
   </style>
   <g clip-path="url(#frame)">
     <rect width="1200" height="320" fill="url(#sky)"/>
@@ -42,6 +48,24 @@
       <path d="M0 265H1200V320H0Z"/>
     </g>
     <rect width="1200" height="320" fill="url(#shade)"/>
+    <!-- A little night shift companion -->
+    <g transform="translate(814 274)">
+      <path class="tail" d="M-12 -4Q-65 0-67 -22T-85 -42" stroke="#ffc08a" fill="none" stroke-width="15" stroke-linecap="round"/>
+      <path fill="#ef915e" d="M-36 0Q-36-70 0-70T36 0Z"/>
+      <ellipse cy="-16" rx="19" ry="18" fill="#ffe3b9"/>
+      <path fill="#ffb379" d="M-43-65L-40-104L-17-87Q0-92 17-87L40-104L43-65Q49-31 0-31T-43-65"/>
+      <path fill="#c26155" d="M-35-93l13 10-14 6ZM35-93L22-83l14 6Z"/>
+      <path fill="#e17a50" d="M-12-88l5 12 3-13h8l3 13 5-12Z"/>
+      <g class="eyes" fill="#17213b">
+        <ellipse cx="-20" cy="-61" rx="5" ry="7"/><ellipse cx="20" cy="-61" rx="5" ry="7"/>
+      </g>
+      <path d="M-6-55H6L0-49Z" fill="#8b4140"/>
+      <path d="M-9-47Q-5-43 0-49Q5-43 9-47" stroke="#8b4140" stroke-width="2" fill="none"/>
+      <g fill="#ffcf99"><ellipse cx="-21" cy="-2" rx="14" ry="7"/><ellipse cx="21" cy="-2" rx="14" ry="7"/></g>
+    </g>
+    <g class="birds" stroke="#10172e" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M771 131q10-2 16 7 5-11 16-12M816 120q8-1 12 5 4-8 12-9M744 115q7-1 10 4 3-7 10-8"/>
+    </g>
     <!-- Coffee and rising steam -->
     <g fill="none" stroke="#fff3d2" stroke-width="7" stroke-linecap="round">
       <path class="steam" d="M942 160q-12-12 0-24t0-24"/>
