@@ -77,3 +77,13 @@ Percentual de bytes de código por linguagem nos meus repositórios públicos, e
 <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Linguagens por número de commits">
 
 </details>
+
+<details>
+<summary><strong>🐍 Soltar a cobra no meu gráfico de contribuições</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Erickx00/Erickx00/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Erickx00/Erickx00/output/snake.svg" width="100%" alt="Cobra percorrendo minhas contribuições">
+</picture>
+
+</details>
