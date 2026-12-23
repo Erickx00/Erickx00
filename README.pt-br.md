@@ -38,6 +38,14 @@ Se o CEP estiver fora do formato esperado, a API retorna `400 Bad Request`. Se o
 - **Front-end** · HTML, CSS, JavaScript, TypeScript
 - **Ferramentas** · Git, GitHub, Docker, Postman, IntelliJ IDEA, VS Code
 
+## Linguagens nos meus projetos
+
+<p align="center">
+  <a href="./languages.svg"><img src="./languages.svg" width="680" alt="Gráfico circular de linguagens. Java lidera, seguido de TypeScript."></a>
+</p>
+
+Percentual de bytes de código por linguagem nos meus repositórios públicos, excluindo forks.
+
 <details>
 <summary><strong>Minha atividade no GitHub</strong></summary>
 
