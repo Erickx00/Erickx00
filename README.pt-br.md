@@ -8,6 +8,12 @@
 
 Estudo **Análise e Desenvolvimento de Sistemas** e desenvolvo APIs com **Java e Spring Boot**. Gosto de investigar o que acontece quando duas requisições chegam ao mesmo tempo. No EventHub, por exemplo, como garantir que o mesmo ingresso só dê direito a uma entrada?
 
+<p align="center">
+  <a href="#projetos-em-destaque">Projetos</a> · <a href="#do-cep-ao-cadastro">Exemplo de API</a> · <a href="#tecnologias">Tecnologias</a>
+</p>
+
+<img src="./terminal.svg" width="100%" alt="Exemplo animado de terminal com testes Maven e Spring Boot pronto">
+
 ## Projetos em destaque
 
 | Projeto | Como funciona |
