@@ -2,16 +2,7 @@
   <title id="title">POST /clientes → ViaCEP → H2 → 201 Created</title>
   <style>
     text { font-family: Consolas, monospace; font-size:30px; font-weight:bold; text-anchor: middle; fill: #f5f7ff }
-    .packet { animation: request 5s ease-in-out infinite }
-    @keyframes request {
-      0% {opacity:0}
-      8% {opacity:1; transform:translateX(0)}
-      30%,40% {transform:translateX(303px)}
-      62%,72% {transform:translateX(505px)}
-      94% {opacity:1;transform:translateX(755px)}
-      100% {opacity:0;transform:translateX(755px)}
-    }
-    @media (prefers-reduced-motion:reduce) { .packet {animation:none} }
+    @media (prefers-reduced-motion:reduce) { .packet {visibility:hidden} }
   </style>
   <rect width="1100" height="136" rx="18" fill="#0c1429"/>
   <text x="158" y="63">POST /clientes</text>
@@ -24,5 +15,8 @@
     <circle cx="158" cy="97" r="6"/><circle cx="461" cy="97" r="6"/>
     <circle cx="663" cy="97" r="6"/><circle cx="913" cy="97" r="6"/>
   </g>
-  <circle class="packet" cx="158" cy="97" r="10" fill="#ffb58c"/>
+  <circle class="packet" cx="158" cy="97" r="10" fill="#ffb58c">
+    <animate attributeName="cx" values="158;158;461;461;663;663;913;913" keyTimes="0;.08;.30;.40;.62;.72;.94;1" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.94;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
 </svg>
