@@ -8,6 +8,12 @@
 
 I study **Systems Analysis and Development** and build APIs with **Java and Spring Boot**. I like figuring out what happens when two requests arrive at the same time. In EventHub, for example, how do you make sure a single ticket only gets one person through the gate?
 
+<p align="center">
+  <a href="#featured-projects">Projects</a> · <a href="#from-postal-code-to-customer-record">API example</a> · <a href="#tech-stack">Stack</a>
+</p>
+
+<img src="./terminal.svg" width="100%" alt="Illustrative terminal showing Maven tests and Spring Boot ready">
+
 ## Featured projects
 
 | Project | How it works |
